@@ -1,12 +1,14 @@
-import { useRef } from 'react';
+import { useRef, useState } from 'react';
 import { motion, useInView } from 'framer-motion';
 import ScrollReveal from './ScrollReveal';
-import { FiMail, FiPhone, FiMapPin, FiArrowUpRight } from 'react-icons/fi';
+import { FiPhone, FiMapPin, FiArrowUpRight } from 'react-icons/fi';
 import { FaWeixin, FaWeibo } from 'react-icons/fa';
+import { SiTiktok } from 'react-icons/si';
 
 export default function FooterContact() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: '-80px' });
+  const [showConsult, setShowConsult] = useState(false);
 
   return (
     <section
@@ -42,15 +44,15 @@ export default function FooterContact() {
               <div className="flex flex-col gap-5 text-white/40 text-sm">
                 <div className="flex items-center gap-4 hover:text-gold transition-colors cursor-pointer group">
                   <span className="w-8 h-8 border border-[#222] flex items-center justify-center group-hover:border-gold/30 transition-colors">
-                    <FiMail size={14} />
+                    <SiTiktok size={14} />
                   </span>
-                  <span>1758961777@qq.com</span>
+                  <span>82787392170</span>
                 </div>
                 <div className="flex items-center gap-4 hover:text-gold transition-colors cursor-pointer group">
                   <span className="w-8 h-8 border border-[#222] flex items-center justify-center group-hover:border-gold/30 transition-colors">
                     <FiPhone size={14} />
                   </span>
-                  <span>13205389528</span>
+                  <span>15588751562 / 13205389528</span>
                 </div>
                 <div className="flex items-center gap-4 hover:text-gold transition-colors cursor-pointer group">
                   <span className="w-8 h-8 border border-[#222] flex items-center justify-center group-hover:border-gold/30 transition-colors">
@@ -79,7 +81,10 @@ export default function FooterContact() {
                     留下你的需求，我们会在24小时内与你取得联系，
                     安排项目会议。
                   </p>
-                  <button className="w-full py-4 border border-gold/40 text-gold text-sm tracking-[0.2em] hover:bg-gold/10 transition-all duration-300 flex items-center justify-center gap-2 group">
+                  <button
+                    onClick={() => setShowConsult(true)}
+                    className="w-full py-4 border border-gold/40 text-gold text-sm tracking-[0.2em] hover:bg-gold/10 transition-all duration-300 flex items-center justify-center gap-2 group"
+                  >
                     立即咨询
                     <FiArrowUpRight className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                   </button>
@@ -94,7 +99,7 @@ export default function FooterContact() {
                     <FaWeibo size={18} />
                   </a>
                   <a href="#" className="w-12 h-12 border border-[#1a1a1a] flex items-center justify-center text-white/30 hover:text-gold hover:border-gold/30 transition-all">
-                    <FiMail size={18} />
+                    <SiTiktok size={18} />
                   </a>
                 </div>
               </div>
@@ -111,6 +116,27 @@ export default function FooterContact() {
           </div>
         </div>
       </div>
+
+      {/* 立即咨询弹窗 */}
+      {showConsult && (
+        <div
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-black/85 backdrop-blur-sm"
+          onClick={() => setShowConsult(false)}
+        >
+          <img
+            src="/images/contact/qrcode.JPG"
+            alt="立即咨询"
+            className="max-w-[80vw] max-h-[80vh] object-contain rounded-lg shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          />
+          <button
+            className="absolute top-6 right-6 w-10 h-10 border border-white/20 rounded-full flex items-center justify-center text-white/60 hover:text-white hover:border-white/40 transition-all text-xl"
+            onClick={() => setShowConsult(false)}
+          >
+            ×
+          </button>
+        </div>
+      )}
     </section>
   );
 }

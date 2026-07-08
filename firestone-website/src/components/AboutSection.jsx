@@ -3,7 +3,8 @@ import { motion, useInView } from 'framer-motion';
 import ScrollReveal from './ScrollReveal';
 import Logo from './Logo';
 import LogoLoop from './LogoLoop';
-import { FiMail, FiPhone, FiMapPin } from 'react-icons/fi';
+import { SiTiktok } from 'react-icons/si';
+import { FiPhone, FiMapPin } from 'react-icons/fi';
 
 const stats = [
   { value: '10,000+', label: '完成项目' },
@@ -40,12 +41,12 @@ export default function AboutSection() {
 
               <div className="flex flex-col gap-3 text-sm text-white/40">
                 <div className="flex items-center gap-3">
-                  <FiMail className="text-gold/60" />
-                  <span>1758961777@qq.com</span>
+                  <SiTiktok className="text-gold/60" />
+                  <span>82787392170</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <FiPhone className="text-gold/60" />
-                  <span>13205389528</span>
+                  <span>15588751562 / 13205389528</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <FiMapPin className="text-gold/60" />

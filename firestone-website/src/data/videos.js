@@ -1,0 +1,18 @@
+export const videos = [
+  { title: '就「潮」这看', client: '品牌形象片', category: '宣传片', year: '2025', video: '/videos/就「潮」这看.mp4' },
+  { title: '菱感派对', client: '活动记录', category: '活动', year: '2025', video: '/videos/菱感派对.mp4' },
+  { title: '品鉴会', client: '活动记录', category: '活动', year: '2025', video: '/videos/品鉴会.mp4' },
+  { title: '技能大赛', client: '赛事记录', category: '活动', year: '2025', video: '/videos/技能大赛跳舞.mp4' },
+  { title: '科技会议', client: '会议记录', category: '会议', year: '2025', video: '/videos/科技会议.mp4' },
+  { title: '中国体育彩票', client: '品牌广告', category: '广告', year: '2025', video: '/videos/中国体育彩票.mp4' },
+  { title: '徐家棚京东', client: '京东', category: '活动', year: '2025', video: '/videos/11.11徐家棚京东_副本.mp4' },
+  { title: '光谷马拉松展位', client: '赛事记录', category: '活动', year: '2025', video: '/videos/11.16光谷马拉松展位_副本.mp4' },
+  { title: '新天地骑行障碍赛', client: '武汉新天地', category: '活动', year: '2025', video: '/videos/11.16新天地系列骑行障碍赛_副本.mp4' },
+  { title: '武汉新天地', client: '活动记录', category: '活动', year: '2025', video: '/videos/12.30武汉新天地.mp4' },
+  { title: '体彩亲橙万象汇', client: '中国体育彩票', category: '活动', year: '2025', video: '/videos/2025.11.22 体彩亲橙万象汇1号门室内中庭_副本.mp4' },
+  { title: '体彩渡江节', client: '中国体育彩票', category: '活动', year: '2025', video: '/videos/2025.7.16体彩渡江节_副本.mp4' },
+  { title: '体彩就要摊开玩儿', client: '中国体育彩票', category: '活动', year: '2025', video: '/videos/2025.8.16体彩就要摊开玩儿3_副本.mp4' },
+  { title: '王家湾京东MALL', client: '京东', category: '活动', year: '2025', video: '/videos/3.15王家湾京东mall1_副本.mp4' },
+  { title: '技能大师', client: '赛事记录', category: '活动', year: '2025', video: '/videos/9.2技能大师_副本.mp4' },
+  { title: '华中广汽车展', client: '广汽', category: '展会', year: '2025', video: '/videos/华中广汽车展_副本.mp4' },
+];

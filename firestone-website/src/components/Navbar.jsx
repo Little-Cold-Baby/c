@@ -25,15 +25,9 @@ export default function Navbar() {
 
         {/* 中间导航 */}
         <div className="hidden md:flex items-center gap-10 absolute left-1/2 -translate-x-1/2">
-          {['关于', '作品'].map((item) => (
-            <a
-              key={item}
-              href={`#${item}`}
-              className="text-sm tracking-[0.2em] text-white/60 hover:text-white transition-colors duration-300 font-bold"
-            >
-              {item}
-            </a>
-          ))}
+          <a href="#关于" className="text-sm tracking-[0.2em] text-white/60 hover:text-white transition-colors duration-300 font-bold">关于</a>
+          <a href="#作品" className="text-sm tracking-[0.2em] text-white/60 hover:text-white transition-colors duration-300 font-bold">作品</a>
+          <a href="#线下课" className="text-sm tracking-[0.2em] text-white/60 hover:text-white transition-colors duration-300 font-bold">线下课</a>
           <a
             href="#联系"
             className="text-sm tracking-[0.2em] text-gold hover:text-gold-dim transition-colors duration-300 font-bold"
@@ -63,7 +57,7 @@ export default function Navbar() {
       {menuOpen && (
         <div className="md:hidden bg-[#0a0a0a]/95 backdrop-blur-xl border-t border-[#222]">
           <div className="container-wide py-6 flex flex-col gap-6">
-            {['关于', '作品'].map((item) => (
+            {['关于', '作品', '线下课'].map((item) => (
               <a
                 key={item}
                 href={`#${item}`}
