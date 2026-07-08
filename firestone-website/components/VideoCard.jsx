@@ -1,3 +1,4 @@
+'use client';
 import { useRef, useState, useCallback } from 'react';
 import { motion } from 'framer-motion';
 import { FiPlay, FiPause } from 'react-icons/fi';

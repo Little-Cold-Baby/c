@@ -1,5 +1,6 @@
+'use client';
 import { useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { useInView } from 'framer-motion';
 import ScrollReveal from './ScrollReveal';
 import VideoCard from './VideoCard';
@@ -22,7 +23,7 @@ export default function FeaturedVideos() {
                 视频<span className="text-white/20">花絮</span>
               </h2>
             </div>
-            <Link to="/videos" className="hidden md:flex items-center gap-2 text-white/40 hover:text-gold transition-colors text-sm tracking-widest group">
+            <Link href="/videos" className="hidden md:flex items-center gap-2 text-white/40 hover:text-gold transition-colors text-sm tracking-widest group">
               更多 <span className="group-hover:translate-x-1 transition-transform">→</span>
             </Link>
           </div>
@@ -42,7 +43,7 @@ export default function FeaturedVideos() {
         </div>
 
         <div className="mt-8 text-center md:hidden">
-          <Link to="/videos" className="inline-block px-8 py-3 border border-white/10 text-white/40 text-sm tracking-[0.2em] hover:border-gold/30 hover:text-gold transition-all">
+          <Link href="/videos" className="inline-block px-8 py-3 border border-white/10 text-white/40 text-sm tracking-[0.2em] hover:border-gold/30 hover:text-gold transition-all">
             更多
           </Link>
         </div>

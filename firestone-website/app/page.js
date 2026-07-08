@@ -1,12 +1,13 @@
-import Navbar from '../components/Navbar';
-import HeroSection from '../components/HeroSection';
-import AboutSection from '../components/AboutSection';
-import FeaturedVideos from '../components/FeaturedVideos';
-import DomeGallery from '../components/DomeGallery';
-import CircularGallery from '../components/CircularGallery';
-import CoursesSection from '../components/CoursesSection';
-import FooterContact from '../components/FooterContact';
-import SplashCursor from '../components/SplashCursor';
+'use client';
+
+import Navbar from '@/components/Navbar';
+import HeroSection from '@/components/HeroSection';
+import AboutSection from '@/components/AboutSection';
+import FeaturedVideos from '@/components/FeaturedVideos';
+import DomeGallery from '@/components/DomeGallery';
+import CircularGallery from '@/components/CircularGallery';
+import CoursesSection from '@/components/CoursesSection';
+import FooterContact from '@/components/FooterContact';
 
 const PORTFOLIO_IMAGES = [
   { src: '/images/portfolio/0U7A8154-opq3387650402.jpg', alt: '作品' },

@@ -1,10 +1,12 @@
+'use client';
+
 import { useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { useInView } from 'framer-motion';
 import { FiArrowLeft } from 'react-icons/fi';
-import ScrollReveal from '../components/ScrollReveal';
-import VideoCard from '../components/VideoCard';
-import { videos } from '../data/videos';
+import ScrollReveal from '@/components/ScrollReveal';
+import VideoCard from '@/components/VideoCard';
+import { videos } from '@/data/videos';
 
 export default function AllVideosPage() {
   const ref = useRef(null);
@@ -17,7 +19,7 @@ export default function AllVideosPage() {
         <ScrollReveal className="mb-12 md:mb-20">
           <div className="flex items-center gap-6 mb-8">
             <Link
-              to="/"
+              href="/"
               className="flex items-center gap-2 text-white/40 hover:text-gold transition-colors"
             >
               <FiArrowLeft size={18} />
